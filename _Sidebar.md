@@ -5,4 +5,4 @@
 * [Algoritmos desarrollados](https://github.com/Joel-Araya/Proyecto_3-Circuit_Designer/wiki/Descripción-detallada-de-los-algoritmos-desarrollados.)
 * [Funcionalidades](https://github.com/Joel-Araya/Proyecto_3-Circuit_Designer/wiki/SS-funcionalidades)
 * [Lecciones aprendidas](https://github.com/Joel-Araya/Proyecto_3-Circuit_Designer/wiki/Lecciones-aprendidas)
-* [Problemas encrontados](https://github.com/Joel-Araya/Proyecto_3-Circuit_Designer/wiki/Problemas-encontrados)
+* [Problemas encrontrados](https://github.com/Joel-Araya/Proyecto_3-Circuit_Designer/wiki/Problemas-encontrados)
